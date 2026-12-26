@@ -17,7 +17,7 @@ jobs:
         include:
           - os: ubuntu-latest
             artifact: chezemon-linux-amd64
-          - os: macos-14
+          - os: macos-15
             artifact: chezemon-darwin-arm64
           - os: windows-latest
             artifact: chezemon-windows-amd64.exe
